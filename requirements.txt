@@ -1,0 +1,26 @@
+# 데이터 처리 / 분석
+numpy
+pandas==2.2.3   # WM-811K(LSWMD.pkl)은 구버전 pandas로 저장돼 있어 2.2.x로 고정
+scipy
+scikit-learn
+
+# 시각화
+matplotlib
+seaborn
+
+# 이미지 처리
+Pillow
+opencv-python
+
+# Grad-CAM (PyTorch용)
+grad-cam
+
+# 노트북 환경
+jupyterlab
+ipykernel
+
+# 진행률 표시
+tqdm
+
+# 참고: PyTorch(GPU)는 아래 명령으로 따로 설치합니다.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
